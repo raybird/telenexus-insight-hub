@@ -1,75 +1,74 @@
 {
-  "version": "v26.1129.2334",
+  "version": "v26.1202.2330",
   "source": "TeleNexus-Insight-Hub",
-  "timestamp": "2026-11-29T23:34:16+08:00",
-  "ts_utc": "2026-11-29T15:34:16Z",
-  "date_calibrated": "Sun Nov 29 23:34:16 CST 2026",
-  "cycle": "W48 Sun — 排程 #78 觸發全域洞察蒸餾與記憶規訓 v82（間隔 1 日：11/28 v81→11/29 v82，每日節奏連續第八日）。本日呈現『部分產出、驗收分叉』：tech-scouting #154 12:00 已落盤 stream v51.1129.1200 與五檔 archive/index 更新，但 worktree 5M+7U、ahead 6 未收斂；my-astrology 06:00 新增 11/29 卦文卻仍未版控；curiosity #85 23:00 fire 14.4s done 僅 responseLength 171，JOURNAL/SPEC mtime 停留 09/12，屬低產出/未驗收 green 風險；pine 今日零新增且 ahead 3；insight-hub 寫入前 ahead 0。runner 近期排程事件可見 #82/#85/#78，記憶 6,268、Memoria prune dry-run 全零、磁碟 379G/468G(86%,66G)。",
-  "signal_level": "high",
+  "timestamp": "2026-12-02T23:30:08+08:00",
+  "ts_utc": "2026-12-02T15:30:08Z",
+  "date_calibrated": "Wed Dec 2 23:30:08 CST 2026",
+  "cycle": "W49 Wed — 排程 #83 觸發全域洞察蒸餾與記憶規訓 v83（間隔 3 日：11/29 v82→12/2 v83，每日節奏中斷，11/30 與 12/1 未出刊）。本日呈現『全域靜默、債未收斂』：tech-scouting 有未提交交付債（stream v43→v52 #144→#155、8 檔 untracked archive，5M+7U+ahead6 舊症未清），pine #155 12/1 06:35 已 commit 199 策略但 12/2 零新增，my-astrology 占卜至 12/1 仍全數 untracked，curiosity 靜默自 09/12，其餘支柱休眠自 03–05 月。date 校準 Wed Dec 2 23:30:08 CST 2026 → 2026-12-02T15:30:08Z → v26.1202.2330，零偏移。",
+  "signal_level": "medium",
   "global_evolution_status": {
-    "sovereignty_level": "PARTIAL_ARTIFACT_DAY_TECH_LANDED_BUT_DIRTY_ASTROLOGY_UNTRACKED_CURIOSITY_THIN_GREEN_PINE_DORMANT_DEBT_PERSISTS_DISK_86PCT",
+    "sovereignty_level": "QUIET_DAY_TECH_UNCOMMITTED_DEBT_ASTROLOGY_UNTRACKED_PINE_CLEAN_BUT_IDLE_CURIOSITY_DORMANT_DISK_86PCT_RHYTHM_BROKEN",
     "core_breakthroughs": [
-      "【高信號—tech #154 真正落盤，但交付債擴大】GitHub 技術獵頭大會報 #82 12:00:00.006 fire→12:03:03.356 done（183,325ms、outputLen 271,107、responseLength 900），stream.json 更新為 v51.1129.1200；核心訊號：Claude-BugHunter 十連冠但 +1,367/d 較昨減速 15%、app-store-compliance +908/d 加速 71.3%、技能王座差距 5,935→5,664、GTA6 動能轉向硬體分支（VIctory-NVIDIA +89.87%）。同時 repo 仍 5M+7U、ahead 6，產物落地與版控交付仍脫鉤。",
-      "【高信號—curiosity #85 形式 green、內容薄】#85 23:00:00.002 fire→23:00:14.420 done（14,408ms、outputLen 40,702、responseLength 171）；但 curiosity-engine/JOURNAL.md 與 SPEC.md mtime 仍為 2026-09-12 23:40 CST，repo ahead 3 無今日提交。這符合『schedule_done 不等於產物驗收』風險，需以 mtime/版本字串硬斷言攔截。",
-      "【中信號—astrology 有產物無版控】my-astrology 新增 divination_20261129_v2611290600.md（14,147 bytes, 06:00），但 git status 顯示 10+?? 未追蹤檔含 scripts/；今日卦文存在檔案系統，未進入版控主權。",
-      "【中信號—pine 持續休眠、ahead 3 未清】pine-trading-strategies-git 今日無 commit，rev-list 3/0；上次活動仍為 11/27 第 197 策略。green/產出節奏未帶動交易策略支柱。",
-      "【中信號—版控債成常態】快照：insight-hub 0/0、tech ahead 6＋5M+7U、pine ahead 3、curiosity ahead 3、crypto ahead 9、webdota ahead 2＋3M+2U、public-apis ahead 1、astrology 多筆未追蹤。產出日與交付日分離，債務跨支柱累積。",
-      "【中信號—資源與記憶壓力】df 379G/468G（86%，66G 可用），較 v81 再降 1G；memory-cli 6,268（+6）Last Active 23:00:14；Memoria sessions 1,600/events 3,198，prune --all --dry-run 全類別 0。清理面無低垂果實，需結構性容量治理。"
+      "【高信號—tech 交付債未收斂】tech-scouting-hub-git worktree 有 5 個 modified（archives/index.html、archives/list.json、index.html、stream.json、trending_raw.json）與 8 個 untracked archive（11/20–11/30），stream.json 已由 v43.1115.1200（#144）前移至 v52.1130.1200（#155，11/30 12:00）但仍未 git commit；舊症 5M+7U、ahead 6 未清。產物落盤與版控交付嚴重脫鉤。",
+      "【中信號—pine 12/1 僅一筆、12/2 零產出】pine-trading-strategies-git HEAD cc3325b v26.1201.0635（#155，12/1 06:35 CST）新增 1 策略 198→199（Kestrel Williams %R 極端區狀態機），worktree 乾淨，但 12/2 無新 commit，repo 處於 clean idle。",
+      "【中信號—astrology 占卜累積未版控】my-astrology git status 顯示 13 個 divination 檔（11/20–12/1，含 divination_20261201_v2612010600.md 與 workplace 變體）及 scripts/ 全數 ?? untracked，ahead 0。12/2 尚無新卦文。",
+      "【中信號—節奏中斷】v82（11/29 23:34）→ v83（12/2 23:30）跨 3 日，11/30 與 12/1 兩日未出刊，連續八日每日節奏告終。",
+      "【中信號—資源微惡化】df 381G/468G（86%，64G 可用），較 v82 379G/66G 再惡化 2G；memory-cli 6,289（+21）Last Active 2026/12/2 下午12:00:44。"
     ]
   },
   "high_signal_insights": [
     {
-      "domain": "artifact_gated_green",
-      "insight": "curiosity #85 14.4s 完成但 JOURNAL/SPEC 仍停在 09/12，與 tech #154 五檔落地形成對照；green 必須驗證正本 mtime/版本字串/bytes，而非僅 schedule_done。",
-      "actionable": "runner post-run 增加 artifact contract：指定檔案 mtime >= fire time 且版本字串匹配，否則標記 ARTIFACT_MISSING，不計成功 green。"
-    },
-    {
       "domain": "delivery_debt",
-      "insight": "tech 今日有新產出但 repo 5M+7U、ahead 6；astrology 有新卦文但 10+ untracked；pine/curiosity/crypto/webdota/public-apis 亦有 ahead 或髒狀態。產出不會自動變成交付。",
-      "actionable": "將 ahead/behind/untracked 納入每日蒸餾硬指標；優先收斂 tech 今日 #154 檔案、astrology 11/20-11/29 卦文與 scripts、pine/curiosity ahead。"
+      "insight": "tech-scouting stream 已前移至 v52/#155 但未 commit，8 檔 archive untracked；astrology 13 份占卜未追蹤。產出不等於交付，版控債持續擴大。",
+      "actionable": "優先 commit/push tech-scouting #155 相關檔案與 archives；將 my-astrology 11/20–12/1 卦文與 scripts 納入版控；將 ahead/untracked 納入每日蒸餾硬指標。"
     },
     {
-      "domain": "tech_signal_shift",
-      "insight": "技術趨勢從單一明星爆發轉為『高原化＋分支接班』：BugHunter 減速、app-store-compliance 加速、GTA6 熱度移向 NVIDIA/Scarlett/mandy 硬體分支，週榜轉向 agent 可讀工具合約。",
-      "actionable": "Tech-Scouting 後續追蹤 app-store-compliance 持續加速、VIctory-NVIDIA 分支是否轉化實作生態、ffmpeg-skill/MCP 合約類專案的可複用性。"
+      "domain": "rhythm_recovery",
+      "insight": "11/30 與 12/1 兩日未出刊，v82→v83 跨 3 日，每日蒸餾節奏中斷，需恢復日頻。",
+      "actionable": "檢查 runner 排程觸發條件，確認 11/30–12/1 為何未觸發 #79–#82，恢復每日 23:xx CST 出刊。"
     },
     {
       "domain": "capacity_governance",
-      "insight": "磁碟 86%/66G 且 Memoria prune 無可回收項，代表清理腳本已到低收益區；容量風險需從暫存清理升級為資料分層與歸檔策略。",
+      "insight": "磁碟 86%/64G 繼續微惡化，Memoria prune 於 v82 已顯示全零可回收，清理腳本進入低收益區。",
       "actionable": "system-cleanup 後複核 df；若持續 >=86%，盤點 /app/workspace 大目錄、archives/exports 分層、舊備份與未追蹤大型檔，設定容量閾值告警。"
     }
   ],
   "pillar_project_snapshots": {
-    "curiosity-engine": {
-      "last_updated": "2026-09-12T23:40:53+08:00",
-      "status": "THIN_GREEN_RISK — #85 schedule_done 但正本未更新",
-      "today_activity": "#85 23:00:00.002 fire→23:00:14.420 done（14,408ms、outputLen 40,702、responseLength 171）；JOURNAL.md/SPEC.md mtime 仍 2026-09-12，無今日 commit，repo ahead 3。需人工/自動驗收是否為型態B短路。"
-    },
     "tech-scouting-hub-git": {
-      "last_updated": "2026-11-29T12:00:00+08:00",
-      "status": "ARTIFACT_LANDED_BUT_DIRTY — v51.1129.1200 落盤，ahead 6 + 5M+7U",
-      "today_activity": "#154 完成並更新 stream.json v51.1129.1200、trending_raw、archives/index/list 與 2026-11-29 archive；關鍵訊號：BugHunter 十連冠減速、app-store-compliance 加速 71.3%、技能王座差距縮至 5,664、VIctory-NVIDIA +89.87%。"
+      "last_updated": "2026-11-30T12:00:00+08:00",
+      "status": "UNCOMMITTED_DEBT — stream v52.1130.1200 落盤未 commit，5M+7U+ahead6 舊症",
+      "today_activity": "12/2 無新 commit；worktree 5 modified + 8 untracked archive（11/20–11/30）；關鍵訊號：Claude-BugHunter 十一連冠減速、VIctory-NVIDIA 硬體分支、app-store-compliance 降溫。"
     },
     "pine-trading-strategies-git": {
-      "last_updated": "2026-11-27T06:35:27+08:00",
-      "status": "DORMANT_AHEAD_3 — 今日無新策略",
-      "today_activity": "今日無 commit/log；repo 乾淨但 ahead 3。"
+      "last_updated": "2026-12-01T06:35:00+08:00",
+      "status": "CLEAN_IDLE — #155 199 策略已 commit，12/2 零新增",
+      "today_activity": "HEAD cc3325b v26.1201.0635，worktree 乾淨，今日無 commit/log。"
     },
     "my-astrology": {
-      "last_updated": "2026-11-29T06:00:00+08:00",
-      "status": "ARTIFACT_UNTRACKED — 新卦文未版控",
-      "today_activity": "新增 divination_20261129_v2611290600.md（14,147 bytes）；git status 顯示 10 個 divination 檔與 scripts/ 未追蹤，ahead 0。"
+      "last_updated": "2026-12-01T06:00:00+08:00",
+      "status": "ARTIFACT_UNTRACKED — 13 份占卜+scripts 全數 untracked",
+      "today_activity": "divination 至 12/1（含 divination_20261201_v2612010600.md、workplace 變體）；12/2 無新卦文；git status 13??，ahead 0。"
+    },
+    "curiosity-engine": {
+      "last_updated": "2026-09-12T23:40:53+08:00",
+      "status": "DORMANT — 靜默超 80 日",
+      "today_activity": "12/2 無活動；JOURNAL/SPEC mtime 仍 2026-09-12。"
+    },
+    "crypto-market-pulse-git": {
+      "last_updated": "2026-03-31T08:00:00+08:00",
+      "status": "DORMANT — 靜默超 8 個月",
+      "today_activity": "12/2 無活動；ahead 9 舊債未清。"
     },
     "telenexus-insight-hub-git": {
-      "last_updated": "2026-11-29T23:34:16+08:00",
-      "status": "ACTIVE — v82 出刊，date 零偏移；寫入前 ahead 0",
-      "today_activity": "校準系統時間、盤點支柱 git 狀態與今日產物、蒸餾高信號、更新 stream.json；後續執行 Memoria prune 實跑、system-cleanup、git add/commit/push。"
+      "last_updated": "2026-12-02T23:30:08+08:00",
+      "status": "ACTIVE — v83 出刊，date 零偏移；寫入前 ahead 0",
+      "today_activity": "校準系統時間、盤點支柱 git 狀態與今日產物、蒸餾高信號、更新 stream.json；後續執行 git add/commit/push、Memoria prune、system-cleanup。"
     }
   },
   "six_pole_matrix": {
     "Tech": {
-      "activity": "artifact_landed",
-      "note": "tech-scouting v51.1129.1200 落盤；BugHunter 減速、合規加速、MCP/agent 合約週榜上升。"
+      "activity": "uncommitted_debt",
+      "note": "tech-scouting stream v52/#155 已產出未 commit；5M+7U+ahead6 舊症。"
     },
     "Crypto": {
       "activity": "dormant_debt",
@@ -80,40 +79,36 @@
       "note": "physical-intelligence-hub 無今日變化。"
     },
     "Social": {
-      "activity": "low_activity",
-      "note": "astrology 有新卦文但未版控；social-sentiment-observatory 無今日變化。"
+      "activity": "untracked_artifact",
+      "note": "astrology 占卜至 12/1 但全數 untracked；social-sentiment-observatory 無今日變化。"
     },
     "Policy": {
       "activity": "watch",
-      "note": "app-store-compliance 加速可視為平台政策/合規工具需求訊號。"
+      "note": "app-store-compliance 降溫，平台政策/合規工具需求訊號趨緩。"
     },
     "Security": {
       "activity": "verification_gap",
-      "note": "curiosity thin green 暴露 artifact 驗收缺口；磁碟 86% 持續惡化。"
+      "note": "curiosity 靜默、tech 交付債、磁碟 86% 持續惡化。"
     }
   },
   "observations": [
-    "【時距】v81（11/28 23:32:55 CST）→ v82（2026-11-29T23:34:16+08:00）＝1 日，每日節奏連續第八日；date 校準 Sun Nov 29 23:34:16 CST 2026 → 2026-11-29T15:34:16Z → v26.1129.2334，零偏移。",
-    "【tech 落盤】#82 12:00:00.006 fire→12:03:03.356 done（183,325ms、outputLen 271,107、responseLength 900）；stream v51.1129.1200 已更新，但 repo 5M+7U、ahead 6。",
-    "【tech 訊號】Claude-BugHunter +1,367/d 十連冠減速 15%；app-store-compliance +908/d 加速 71.3%；技能王座差距 5,935→5,664；VIctory-NVIDIA +89.87% 顯示 GTA6 熱度轉向硬體分支。",
-    "【curiosity 薄綠】#85 23:00:00.002 fire→23:00:14.420 done（14,408ms、outputLen 40,702、responseLength 171）；JOURNAL/SPEC mtime 仍 2026-09-12，repo ahead 3，需 artifact 驗收。",
-    "【astrology】新增 divination_20261129_v2611290600.md（14,147 bytes, 06:00），但 10 個卦文+scripts/ 仍未追蹤。",
-    "【版控債】insight-hub 0/0；tech ahead6+5M+7U；pine ahead3；curiosity ahead3；crypto ahead9；webdota ahead2+3M+2U；public-apis ahead1；astrology 多筆 untracked。",
-    "【記憶】memory-cli 6,268 messages, Last Active 2026/11/29 下午11:00:14；Memoria stats sessions 1,600/events 3,198；prune --all --dry-run 全零。",
-    "【資源】df 379G/468G（86%，66G 可用）；free 指令不可用於此環境，僅以 df 記錄磁碟。"
+    "【時距】v82（2026-11-29T23:34:16+08:00）→ v83（2026-12-02T23:30:08+08:00）＝3 日，11/30 與 12/1 未出刊，每日節奏中斷；date 校準 Wed Dec 2 23:30:08 CST 2026 → 2026-12-02T15:30:08Z → v26.1202.2330，零偏移。",
+    "【tech 債】tech-scouting stream v43→v52（#144→#155）已修改但未 commit，5M+7U+ahead6 舊症未清，8 檔 archive untracked。",
+    "【pine】#155 v26.1201.0635（12/1 06:35）199 策略已 commit，worktree 乾淨，12/2 零新增。",
+    "【astrology】占卜累積至 12/1（13 個 divination + scripts），全數 ?? untracked，12/2 無新卦文。",
+    "【curiosity/crypto/physical】皆靜默，curiosity 自 09/12、crypto 自 03/31、physical 自 03/31 無活動。",
+    "【資源】df 381G/468G（86%，64G 可用）、memory-cli 6,289 messages，Last Active 2026/12/2 下午12:00:44。"
   ],
   "next_actions": [
-    "【最高—artifact gate】為 curiosity/tech 等排程加入 post-run 驗收：mtime>=fire、版本字串存在、bytes>閾值；失敗標 ARTIFACT_MISSING，不以 responseLength 判 green。",
-    "【高—收斂版控債】優先 commit/push tech-scouting #154 相關檔案與舊 archives；整理 my-astrology 11/20-11/29 卦文與 scripts 納入版控；評估 pine/curiosity ahead 分支推送。",
-    "【高—容量治理】system-cleanup 後複核 df；若 >=86% 盤點 workspace 大目錄與 archives 分層，為 Memoria/exports/暫存設保留期限與告警。",
-    "【中—趨勢追蹤】下次 tech-scouting 驗證 app-store-compliance 加速是否持續、VIctory-NVIDIA 分支是否形成實作鏈、agent 合約型技能（ffmpeg-skill 等）採用度。"
+    "【最高—收斂版控債】commit/push tech-scouting #155 stream 與 archives；將 my-astrology 11/20–12/1 卦文與 scripts 納入版控；評估 pine/curiosity ahead 推送。",
+    "【高—恢復節奏】確認 runner 為何 11/30–12/1 未觸發蒸餾，恢復每日出刊。",
+    "【高—容量治理】system-cleanup 後複核 df；若 >=86% 盤點 workspace 大目錄與 archives 分層，設容量閾值告警。"
   ],
   "system_resources": {
-    "disk_usage": "379G / 468G（86%，66G 可用）",
-    "disk_change": "較 v81 微惡化：378G→379G、67G→66G，使用率維持 86%。",
-    "memory_cli": "6,268 messages, Last Active 2026/11/29 下午11:00:14",
-    "memoria_stats": "sessions 1,600 / events 3,198 / skills 0 / lastSession 2026-06-13T15:31:56.387Z",
-    "notes": "11/29（週日 W48）233x CST。基調：『產物要驗收、落盤要交付、green 不可薄。』"
+    "disk_usage": "381G / 468G（86%，64G 可用）",
+    "disk_change": "較 v82 微惡化：379G→381G、66G→64G，使用率維持 86%。",
+    "memory_cli": "6,289 messages, Last Active 2026/12/2 下午12:00:44",
+    "notes": "12/2（週三 W49）233x CST。基調：『全域靜默、債未收斂、節奏中斷、需恢復日頻與交付。』"
   },
-  "audit_memo": "11/29 23:31 CST 排程 #78 觸發 v82。date 校準：Sun Nov 29 23:34:16 CST 2026 → 2026-11-29T23:34:16+08:00 / 2026-11-29T15:34:16Z → v26.1129.2334，零偏移。取證：① git 狀態/ rev-list：insight-hub 0/0、tech ahead6+5M+7U、pine ahead3、curiosity ahead3、crypto ahead9、webdota ahead2+3M+2U、public-apis ahead1、astrology 10+ untracked。② events.jsonl：#82 12:00 fire 183,325ms done responseLength 900；#85 23:00 fire 14,408ms done responseLength 171；#78 fire。③ 產物：tech stream v51.1129.1200；curiosity JOURNAL/SPEC mtime 2026-09-12；astrology divination_20261129_v2611290600.md 14,147 bytes。④ 資源：df 379G/468G 86% 66G；memory-cli 6,268；Memoria stats 1,600/3,198，prune dry-run 全零。⑤ 後續依排程執行 Memoria prune 實跑、system-cleanup、git add/commit/push；本檔寫入時尚未預寫其結果。"
+  "audit_memo": "12/2 23:30 CST 排程 #83 觸發 v83。date 校準：Wed Dec 2 23:30:08 CST 2026 → 2026-12-02T23:30:08+08:00 / 2026-12-02T15:30:08Z → v26.1202.2330，零偏移。取證：① git 狀態：tech-scouting 5 modified + 8 untracked archive，stream v52 未 commit；pine clean idle；astrology 13?? untracked；curiosity/crypto/physical 靜默。② 產物：pine #155 199 策略（12/1）；tech #155 v52.1130.1200（11/30，未 commit）。③ 資源：df 381G/468G 86% 64G；memory-cli 6,289。④ 後續依排程執行 git add/commit/push、Memoria prune、system-cleanup。"
 }
