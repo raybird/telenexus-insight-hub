@@ -1,53 +1,53 @@
 {
-  "version": "v26.1202.2330",
+  "version": "v26.1203.2330",
   "source": "TeleNexus-Insight-Hub",
-  "timestamp": "2026-12-02T23:30:08+08:00",
-  "ts_utc": "2026-12-02T15:30:08Z",
-  "date_calibrated": "Wed Dec 2 23:30:08 CST 2026",
-  "cycle": "W49 Wed — 排程 #83 觸發全域洞察蒸餾與記憶規訓 v83（間隔 3 日：11/29 v82→12/2 v83，每日節奏中斷，11/30 與 12/1 未出刊）。本日呈現『全域靜默、債未收斂』：tech-scouting 有未提交交付債（stream v43→v52 #144→#155、8 檔 untracked archive，5M+7U+ahead6 舊症未清），pine #155 12/1 06:35 已 commit 199 策略但 12/2 零新增，my-astrology 占卜至 12/1 仍全數 untracked，curiosity 靜默自 09/12，其餘支柱休眠自 03–05 月。date 校準 Wed Dec 2 23:30:08 CST 2026 → 2026-12-02T15:30:08Z → v26.1202.2330，零偏移。",
+  "timestamp": "2026-12-03T23:30:06+08:00",
+  "ts_utc": "2026-12-03T15:30:06Z",
+  "date_calibrated": "Thu Dec 3 23:30:06 CST 2026",
+  "cycle": "W49 Thu — 排程 #84 觸發全域洞察蒸餾與記憶規訓 v84（間隔 1 日：12/2 v83→12/3 v84，每日節奏部分恢復）。本日呈現『靜默中釋出單一占卜卦文，版控債未動』：my-astrology 新增 divination_20261203_v2612030600.md（今日唯一新產物，全數 14 份占卜+scripts 仍 untracked），tech-scouting 舊債未動（5M+7U+ahead6，8 檔 untracked archive 停滯於 11/20–11/30，無今日新增），pine #155 199 策略 clean idle（12/1 後零新增），curiosity 靜默自 09/12，crypto/physical/social 休眠。date 校準 Thu Dec 3 23:30:06 CST 2026 → 2026-12-03T15:30:06Z → v26.1203.2330，零偏移。",
   "signal_level": "medium",
   "global_evolution_status": {
-    "sovereignty_level": "QUIET_DAY_TECH_UNCOMMITTED_DEBT_ASTROLOGY_UNTRACKED_PINE_CLEAN_BUT_IDLE_CURIOSITY_DORMANT_DISK_86PCT_RHYTHM_BROKEN",
+    "sovereignty_level": "QUIET_DAY_ASTROLOGY_DAILY_DIVINATION_RELEASED_TECH_UNCOMMITTED_DEBT_STATIC_PINE_CLEAN_IDLE_CURIOSITY_DORMANT_DISK_86PCT_RHYTHM_PARTIAL_RECOVERY",
     "core_breakthroughs": [
-      "【高信號—tech 交付債未收斂】tech-scouting-hub-git worktree 有 5 個 modified（archives/index.html、archives/list.json、index.html、stream.json、trending_raw.json）與 8 個 untracked archive（11/20–11/30），stream.json 已由 v43.1115.1200（#144）前移至 v52.1130.1200（#155，11/30 12:00）但仍未 git commit；舊症 5M+7U、ahead 6 未清。產物落盤與版控交付嚴重脫鉤。",
-      "【中信號—pine 12/1 僅一筆、12/2 零產出】pine-trading-strategies-git HEAD cc3325b v26.1201.0635（#155，12/1 06:35 CST）新增 1 策略 198→199（Kestrel Williams %R 極端區狀態機），worktree 乾淨，但 12/2 無新 commit，repo 處於 clean idle。",
-      "【中信號—astrology 占卜累積未版控】my-astrology git status 顯示 13 個 divination 檔（11/20–12/1，含 divination_20261201_v2612010600.md 與 workplace 變體）及 scripts/ 全數 ?? untracked，ahead 0。12/2 尚無新卦文。",
-      "【中信號—節奏中斷】v82（11/29 23:34）→ v83（12/2 23:30）跨 3 日，11/30 與 12/1 兩日未出刊，連續八日每日節奏告終。",
-      "【中信號—資源微惡化】df 381G/468G（86%，64G 可用），較 v82 379G/66G 再惡化 2G；memory-cli 6,289（+21）Last Active 2026/12/2 下午12:00:44。"
+      "【高信號—tech 交付債持續靜默】tech-scouting-hub-git worktree 維持 5 個 modified（archives/index.html、archives/list.json、index.html、stream.json、trending_raw.json）與 8 個 untracked archive（11/20–11/30），無今日新增；stream v52.1130.1200（#155）仍未 git commit，舊症 5M+7U+ahead6 未清。產物落盤與版控交付持續脫鉤，本日無新交付動作。",
+      "【高信號—astrology 今日釋出單一卦文】my-astrology 新增 divination_20261203_v2612030600.md（12/3 06:00 CST），累計 14 個 divination（11/20–12/3，含 divination_20261201_v2612010600.md、divination_20261201_workplace_v2612010639.md 與 workplace 變體）及 scripts/ 全數 ?? untracked，ahead 0。占卜連續 14 日有產出，但版控債擴大。",
+      "【中信號—pine 12/1 後零產出、clean idle】pine-trading-strategies-git HEAD cc3325b v26.1201.0635（#155，12/1 06:35 CST）199 策略（Kestrel Williams %R 極端區狀態機），worktree 乾淨，12/3 零新 commit，repo 處於 clean idle。",
+      "【中信號—節奏部分恢復】v82（11/29 23:34）→ v83（12/2 23:30）跨 3 日，v83（12/2 23:30）→ v84（12/3 23:30）恢復為 1 日間隔，每日蒸餾節奏部分恢復，但 11/30 與 12/1 兩日缺刊缺口仍未彌補。",
+      "【中信號—資源持續微惡化】df 382G/468G（86%，63G 可用），較 v83 381G/64G 再惡化 1G；memory-cli Last Active 2026/12/2 下午12:00:44。"
     ]
   },
   "high_signal_insights": [
     {
       "domain": "delivery_debt",
-      "insight": "tech-scouting stream 已前移至 v52/#155 但未 commit，8 檔 archive untracked；astrology 13 份占卜未追蹤。產出不等於交付，版控債持續擴大。",
-      "actionable": "優先 commit/push tech-scouting #155 相關檔案與 archives；將 my-astrology 11/20–12/1 卦文與 scripts 納入版控；將 ahead/untracked 納入每日蒸餾硬指標。"
+      "insight": "tech-scouting stream v52/#155 落盤未 commit（5M+7U+ahead6 舊症），8 檔 archive untracked；my-astrology 今日新增 1 份卦文但 14 份占卜+scripts 全數 untracked。產出不等於交付，版控債持續擴大且無收斂跡象。",
+      "actionable": "優先 commit/push tech-scouting #155 stream 與 archives；將 my-astrology 11/20–12/3 卦文與 scripts 納入版控；將 ahead/untracked 納入每日蒸餾硬指標。"
     },
     {
       "domain": "rhythm_recovery",
-      "insight": "11/30 與 12/1 兩日未出刊，v82→v83 跨 3 日，每日蒸餾節奏中斷，需恢復日頻。",
-      "actionable": "檢查 runner 排程觸發條件，確認 11/30–12/1 為何未觸發 #79–#82，恢復每日 23:xx CST 出刊。"
+      "insight": "v83→v84 恢復為 1 日間隔（12/2→12/3），每日蒸餾節奏部分恢復，但 11/30 與 12/1 兩日缺刊缺口（v82→v83 跨 3 日）仍未彌補，需確認 runner 觸發條件防止再次中斷。",
+      "actionable": "檢查 runner 排程觸發條件，確認 11/30–12/1 為何未觸發 #79–#82，恢復每日 23:xx CST 穩定出刊，避免節奏反覆。"
     },
     {
       "domain": "capacity_governance",
-      "insight": "磁碟 86%/64G 繼續微惡化，Memoria prune 於 v82 已顯示全零可回收，清理腳本進入低收益區。",
+      "insight": "磁碟 86%/63G 繼續微惡化（v83 381G/64G → v84 382G/63G），Memoria prune 已顯示全零可回收，清理腳本進入低收益區。",
       "actionable": "system-cleanup 後複核 df；若持續 >=86%，盤點 /app/workspace 大目錄、archives/exports 分層、舊備份與未追蹤大型檔，設定容量閾值告警。"
     }
   ],
   "pillar_project_snapshots": {
     "tech-scouting-hub-git": {
       "last_updated": "2026-11-30T12:00:00+08:00",
-      "status": "UNCOMMITTED_DEBT — stream v52.1130.1200 落盤未 commit，5M+7U+ahead6 舊症",
-      "today_activity": "12/2 無新 commit；worktree 5 modified + 8 untracked archive（11/20–11/30）；關鍵訊號：Claude-BugHunter 十一連冠減速、VIctory-NVIDIA 硬體分支、app-store-compliance 降溫。"
+      "status": "UNCOMMITTED_DEBT — stream v52.1130.1200 落盤未 commit，5M+7U+ahead6 舊症，本日無新增",
+      "today_activity": "12/3 無新 commit；worktree 維持 5 modified + 8 untracked archive（11/20–11/30，無今日新檔案）；關鍵訊號：Claude-BugHunter 十一連冠減速、VIctory-NVIDIA 硬體分支、app-store-compliance 降溫。"
     },
     "pine-trading-strategies-git": {
       "last_updated": "2026-12-01T06:35:00+08:00",
-      "status": "CLEAN_IDLE — #155 199 策略已 commit，12/2 零新增",
+      "status": "CLEAN_IDLE — #155 199 策略已 commit，12/3 零新增",
       "today_activity": "HEAD cc3325b v26.1201.0635，worktree 乾淨，今日無 commit/log。"
     },
     "my-astrology": {
-      "last_updated": "2026-12-01T06:00:00+08:00",
-      "status": "ARTIFACT_UNTRACKED — 13 份占卜+scripts 全數 untracked",
-      "today_activity": "divination 至 12/1（含 divination_20261201_v2612010600.md、workplace 變體）；12/2 無新卦文；git status 13??，ahead 0。"
+      "last_updated": "2026-12-03T06:00:00+08:00",
+      "status": "ARTIFACT_UNTRACKED — 14 份占卜+scripts 全數 untracked，本日新增 1 份卦文",
+      "today_activity": "divination 新增 divination_20261203_v2612030600.md（今日唯一新產物）；累計至 12/3（含 divination_20261201_v2612010600.md、divination_20261201_workplace_v2612010639.md、workplace 變體）；git status 14??，ahead 0。"
     },
     "curiosity-engine": {
       "last_updated": "2026-09-12T23:40:53+08:00",
@@ -67,8 +67,8 @@
   },
   "six_pole_matrix": {
     "Tech": {
-      "activity": "uncommitted_debt",
-      "note": "tech-scouting stream v52/#155 已產出未 commit；5M+7U+ahead6 舊症。"
+      "activity": "uncommitted_debt_static",
+      "note": "tech-scouting stream v52/#155 已產出未 commit，本日無新增；5M+7U+ahead6 舊症靜默。"
     },
     "Crypto": {
       "activity": "dormant_debt",
@@ -79,8 +79,8 @@
       "note": "physical-intelligence-hub 無今日變化。"
     },
     "Social": {
-      "activity": "untracked_artifact",
-      "note": "astrology 占卜至 12/1 但全數 untracked；social-sentiment-observatory 無今日變化。"
+      "activity": "untracked_artifact_daily_release",
+      "note": "astrology 占卜至 12/3（14 份 divination + scripts，全數 untracked），本日新增 divination_20261203_v2612030600.md；social-sentiment-observatory 無今日變化。"
     },
     "Policy": {
       "activity": "watch",
@@ -92,23 +92,23 @@
     }
   },
   "observations": [
-    "【時距】v82（2026-11-29T23:34:16+08:00）→ v83（2026-12-02T23:30:08+08:00）＝3 日，11/30 與 12/1 未出刊，每日節奏中斷；date 校準 Wed Dec 2 23:30:08 CST 2026 → 2026-12-02T15:30:08Z → v26.1202.2330，零偏移。",
-    "【tech 債】tech-scouting stream v43→v52（#144→#155）已修改但未 commit，5M+7U+ahead6 舊症未清，8 檔 archive untracked。",
-    "【pine】#155 v26.1201.0635（12/1 06:35）199 策略已 commit，worktree 乾淨，12/2 零新增。",
-    "【astrology】占卜累積至 12/1（13 個 divination + scripts），全數 ?? untracked，12/2 無新卦文。",
-    "【curiosity/crypto/physical】皆靜默，curiosity 自 09/12、crypto 自 03/31、physical 自 03/31 無活動。",
-    "【資源】df 381G/468G（86%，64G 可用）、memory-cli 6,289 messages，Last Active 2026/12/2 下午12:00:44。"
+    "【時距】v83（2026-12-02T23:30:08+08:00）→ v84（2026-12-03T23:30:06+08:00）＝1 日，每日節奏部分恢復；date 校準 Thu Dec 3 23:30:06 CST 2026 → 2026-12-03T15:30:06Z → v26.1203.2330，零偏移。",
+    "【tech 債】tech-scouting stream v52/#155 已修改但未 commit，5M+7U+ahead6 舊症未清，8 檔 archive untracked（11/20–11/30），本日無新增。",
+    "【pine】#155 v26.1201.0635（12/1 06:35）199 策略已 commit，worktree 乾淨，12/3 零新增。",
+    "【astrology】占卜累積至 12/3（14 個 divination + scripts），全數 ?? untracked，本日新增 divination_20261203_v2612030600.md。",
+    "【curiosity/crypto/physical/social】皆靜默，curiosity 自 09/12、crypto 自 03/31、physical 自 03/31、social-sentiment-observatory 無活動。",
+    "【資源】df 382G/468G（86%，63G 可用），較 v83 微惡化 1G；memory-cli Last Active 2026/12/2 下午12:00:44。"
   ],
   "next_actions": [
-    "【最高—收斂版控債】commit/push tech-scouting #155 stream 與 archives；將 my-astrology 11/20–12/1 卦文與 scripts 納入版控；評估 pine/curiosity ahead 推送。",
-    "【高—恢復節奏】確認 runner 為何 11/30–12/1 未觸發蒸餾，恢復每日出刊。",
+    "【最高—收斂版控債】commit/push tech-scouting #155 stream 與 archives；將 my-astrology 11/20–12/3 卦文與 scripts 納入版控；評估 pine/curiosity ahead 推送。",
+    "【高—恢復節奏】確認 runner 為何 11/30–12/1 未觸發蒸餾，恢復每日出刊並防止節奏反覆。",
     "【高—容量治理】system-cleanup 後複核 df；若 >=86% 盤點 workspace 大目錄與 archives 分層，設容量閾值告警。"
   ],
   "system_resources": {
-    "disk_usage": "381G / 468G（86%，64G 可用）",
-    "disk_change": "較 v82 微惡化：379G→381G、66G→64G，使用率維持 86%。",
+    "disk_usage": "382G / 468G（86%，63G 可用）",
+    "disk_change": "較 v83 微惡化：381G→382G、64G→63G，使用率維持 86%。",
     "memory_cli": "6,289 messages, Last Active 2026/12/2 下午12:00:44",
-    "notes": "12/2（週三 W49）233x CST。基調：『全域靜默、債未收斂、節奏中斷、需恢復日頻與交付。』"
+    "notes": "12/3（週四 W49）2330 CST。基調：『靜默中釋出單一占卜卦文，版控債未動，節奏部分恢復，需持續收斂與交付。』"
   },
-  "audit_memo": "12/2 23:30 CST 排程 #83 觸發 v83。date 校準：Wed Dec 2 23:30:08 CST 2026 → 2026-12-02T23:30:08+08:00 / 2026-12-02T15:30:08Z → v26.1202.2330，零偏移。取證：① git 狀態：tech-scouting 5 modified + 8 untracked archive，stream v52 未 commit；pine clean idle；astrology 13?? untracked；curiosity/crypto/physical 靜默。② 產物：pine #155 199 策略（12/1）；tech #155 v52.1130.1200（11/30，未 commit）。③ 資源：df 381G/468G 86% 64G；memory-cli 6,289。④ 後續依排程執行 git add/commit/push、Memoria prune、system-cleanup。"
+  "audit_memo": "12/3 23:30 CST 排程 #84 觸發 v84。date 校準：Thu Dec 3 23:30:06 CST 2026 → 2026-12-03T23:30:06+08:00 / 2026-12-03T15:30:06Z → v26.1203.2330，零偏移。取證：① git 狀態：tech-scouting 5 modified + 8 untracked archive（無今日新增），stream v52 未 commit；pine clean idle；astrology 14?? untracked（今日新增 divination_20261203_v2612030600.md）；curiosity/crypto/physical/social 靜默。② 產物：pine #155 199 策略（12/1）；tech #155 v52.1130.1200（11/30，未 commit）；my-astrology divination_20261203_v2612030600.md（12/3 06:00，untracked）。③ 資源：df 382G/468G 86% 63G；memory-cli 6,289。④ 後續依排程執行 git add/commit/push、Memoria 整理、system-cleanup。"
 }
