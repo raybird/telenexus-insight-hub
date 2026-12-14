@@ -1,42 +1,42 @@
 {
-  "version": "v26.1213.2330",
+  "version": "v26.1214.2330",
   "source": "TeleNexus-Insight-Hub",
-  "timestamp": "2026-12-13T23:30:07+08:00",
-  "ts_utc": "2026-12-13T15:30:07Z",
-  "date_calibrated": "Sun Dec 13 23:30:07 CST 2026",
-  "cycle": "W49 Sun — 排程 #92 觸發全域洞察蒸餾與記憶規訓 v92（間隔 3 日：12/10 v91→12/13 v92，週末間隔恢復每日節奏）。本日呈現『tech-scouting #162 未 commit 與 my-astrology 12/12 卦文 untracked 重現版控債，date 嚴格零偏移對齊，磁碟微升 382G/86%』",
+  "timestamp": "2026-12-14T23:30:08+08:00",
+  "ts_utc": "2026-12-14T15:30:08Z",
+  "date_calibrated": "Mon Dec 14 23:30:08 CST 2026",
+  "cycle": "W50 Mon — 排程 #93 觸發全域洞察蒸餾與記憶規訓 v93（間隔 1 日：12/13 v92→12/14 v93，恢復每日節奏）。本日呈現『tech-scouting #163 v60 12:00 已產出未 commit 與 my-astrology 12/12 卦文 untracked 版控債持續，date 嚴格零偏移對齊 23:30:08，磁碟微升 383G/87%』",
   "signal_level": "high",
   "global_evolution_status": {
-    "sovereignty_level": "TECH_SCOUTING_162_UNCOMMITTED_ASTROLOGY_12_12_DIVINATION_UNTRACKED_ALL_OTHERS_CLEAN_DISK_86PCT_DATE_ZERO_OFFSET",
+    "sovereignty_level": "TECH_SCOUTING_163_DIRTY_V60_ASTROLOGY_12_12_DIVINATION_UNTRACKED_TENEXUS_V93_PENDING_ALL_OTHERS_CLEAN_DISK_87PCT_DATE_ZERO_OFFSET",
     "core_breakthroughs": [
-      "【高信號—版控債重現】tech-scouting-hub-git stream.json 已修改未 commit（v59.1211.1200 #162，12/11 12:00）；my-astrology 12/12 新卦文 divination_20261212_v2612120600.md 為 untracked。兩者皆需立即 commit/push 清零。",
-      "【高信號—tech-scouting #162 本地 LLM 與 MCP/Agent 安全雙主軸】mattpocock/skills +1,203（累計 34.7 萬星穩坐王座）、unslothai/unsloth +1,012、ggml-org/llama.cpp +571、Infisical/infisical +678；14 檔每日熱門日增合計約 +8,400⭐。",
-      "【中信號—my-astrology 12/12 新卦文】untracked divination_20261212_v2612120600.md，累計 divination 將從 19 進位 20，待 commit 清零 untracked 債。",
-      "【中信號—資源微升 86%】df 382G/468G（86%，63G 可用），與 v91 381G/86%/65G 比較：381G→382G（+1G）、65G→63G（-2G）、86% 持平，仍處高位需 system-cleanup 後複核。"
+      "【高信號—版控債持續】tech-scouting-hub-git stream.json v60.1214.1200（#163，12/14 12:00）已修改未 commit，archives/2026-12-14_1200_report.md 為 untracked；my-astrology 12/12 新卦文 divination_20261212_v2612120600.md 仍為 untracked。兩者皆需立即 commit/push 清零。",
+      "【高信號—tech-scouting #163 本地 LLM 與 MCP/Agent 安全雙主軸】mksglu/context-mode +1,059（累計 3.9 萬）、DietrichGebert/ponytail +1,316（日增王、累計 21.2 萬）、cloudflare/security-audit-skill +820、NousResearch/hermes-agent +576；12 檔每日熱門日增合計約 +6,400⭐；mattpocock/skills 346,484 vs obra/superpowers 337,413，差距 9,071。",
+      "【中信號—my-astrology 12/12 新卦文】untracked divination_20261212_v2612120600.md（山火賁→火天大有），累計 divination 將從 19 進位 20，待 commit 清零 untracked 債。",
+      "【中信號—資源微升 87%】df 383G/468G（87%，62G 可用），與 v92 382G/86%/63G 比較：382G→383G（+1G）、63G→62G（-1G）、86%→87%（+1%），仍處高位需 system-cleanup 後複核。"
     ]
   },
   "high_signal_insights": [
     {
       "domain": "delivery_debt",
-      "insight": "版控債重現：tech-scouting stream.json 已修改未 commit（#162 v59.1211.1200），my-astrology 12/12 新卦文 untracked。需立即 commit/push，避免債務累積。",
-      "actionable": "telenexus v92 commit/push 後，同步處理 tech-scouting #162 與 my-astrology 12/12 卦文的 pending commit，所有支柱 worktree 應回到乾淨。"
+      "insight": "版控債持續：tech-scouting stream.json v60（#163）已修改未 commit，archives 報告 untracked，my-astrology 12/12 卦文 untracked。需立即 commit/push，避免債務累積。",
+      "actionable": "telenexus v93 commit/push 後，同步處理 tech-scouting #163 與 my-astrology 12/12 卦文的 pending commit，所有支柱 worktree 應回到乾淨。"
     },
     {
       "domain": "tech_trend",
-      "insight": "GitHub Trending 本地 LLM 推理（unsloth +1,012、llama.cpp +571）與 MCP/Agent 安全（Infisical +678、cursor/plugins +389、chrome-devtools-mcp +315）雙主軸延續，mattpocock/skills +1,203 穩坐 34.7 萬星王座。",
+      "insight": "GitHub Trending AI Coding Agent 技能包與 Agent 安全/審計雙主軸領先，mksglu/context-mode +1,059、cloudflare/security-audit-skill +820、DietrichGebert/ponytail +1,316（日增王）、NousResearch/hermes-agent +576 擠入 Trending 第 8。",
       "actionable": "持續追蹤本地 LLM 與 Agent 技能包商品化，納入後續 tech-scouting 每日蒸餾。"
     },
     {
       "domain": "capacity_governance",
-      "insight": "磁碟 382G/468G（86%，63G 可用），v91→v92 用量 +1G、可用 -2G，86% 持平高位。",
-      "actionable": "system-cleanup 後複核 df；若持續 >=86%，盤點 /app/workspace 大目錄、archives/exports 分層、舊備份與未追蹤大型檔，設定容量閾值告警。"
+      "insight": "磁碟 383G/468G（87%，62G 可用），v92→v93 用量 +1G、可用 -1G、86%→87%。",
+      "actionable": "system-cleanup 後複核 df；若持續 >=87%，盤點 /app/workspace 大目錄、archives/exports 分層、舊備份與未追蹤大型檔，設定容量閾值告警。"
     }
   ],
   "pillar_project_snapshots": {
     "tech-scouting-hub-git": {
-      "last_updated": "2026-12-11T12:00:00+08:00",
-      "status": "DIRTY_UNCOMMITTED — v59.1211.1200（#162）stream.json 已修改待 commit，worktree 不乾淨",
-      "today_activity": "GitHub Trending 每日報 #162：mattpocock/skills +1,203（34.7 萬星）、unslothai/unsloth +1,012、ggml-org/llama.cpp +571、Infisical/infisical +678；14 檔日增約 +8,400⭐。產出未 commit，版控債待清。"
+      "last_updated": "2026-12-14T12:00:00+08:00",
+      "status": "DIRTY_UNCOMMITTED — v60.1214.1200（#163）stream.json 已修改待 commit，archives/2026-12-14_1200_report.md untracked，worktree 不乾淨",
+      "today_activity": "GitHub 每日技術獵頭大會報 #163（2026-12-14 12:00 CST）：mksglu/context-mode +1,059（累計 3.9 萬）、DietrichGebert/ponytail +1,316 日增王（累計 21.2 萬）、cloudflare/security-audit-skill +820、NousResearch/hermes-agent +576 擠入第 8；mattpocock/skills 346,484 vs obra/superpowers 337,413，差距 9,071；12 檔日增約 +6,400⭐。產出未 commit，版控債待清。"
     },
     "pine-trading-strategies-git": {
       "last_updated": "2026-12-01T06:35:00+08:00",
@@ -79,15 +79,15 @@
       "today_activity": "今日無活動。"
     },
     "telenexus-insight-hub-git": {
-      "last_updated": "2026-12-10T23:30:07+08:00",
-      "status": "ACTIVE — v91 出刊，date 嚴格零偏移對齊；寫入前 worktree 乾淨，v92 待 commit",
-      "today_activity": "校準系統時間（Sun Dec 13 23:30:07 CST 2026）、盤點支柱 git 狀態與今日產物、蒸餾高信號、更新 stream.json v92；後續執行 git add/commit/push、Memoria prune、system-cleanup。"
+      "last_updated": "2026-12-14T23:30:08+08:00",
+      "status": "ACTIVE — v92 出刊，v93 待 commit，date 嚴格零偏移對齊 Mon Dec 14 23:30:08 CST 2026；寫入前 worktree 乾淨，v93 待 commit",
+      "today_activity": "校準系統時間（Mon Dec 14 23:30:08 CST 2026）、盤點支柱 git 狀態與今日產物、蒸餾高信號、更新 stream.json v93；後續執行 git add/commit/push、Memoria prune、system-cleanup。"
     }
   },
   "six_pole_matrix": {
     "Tech": {
       "activity": "dirty_uncommitted",
-      "note": "tech-scouting #162 v59.1211.1200 stream.json 已修改未 commit；mattpocock/skills +1,203（34.7萬星）、unslothai/unsloth +1,012、ggml-org/llama.cpp +571 本地 LLM 發燒。"
+      "note": "tech-scouting #163 v60.1214.1200 stream.json 已修改未 commit；mksglu/context-mode +1,059、DietrichGebert/ponytail +1,316、cloudflare/security-audit-skill +820 本地 LLM 與 Agent 安全發燒。"
     },
     "Crypto": {
       "activity": "dormant",
@@ -107,27 +107,27 @@
     },
     "Security": {
       "activity": "verification_gap",
-      "note": "curiosity 靜默、磁碟 86% 持高位、tech-scouting 與 my-astrology 版控債待清。"
+      "note": "curiosity 靜默、磁碟 87% 持高位、tech-scouting 與 my-astrology 版控債待清。"
     }
   },
   "observations": [
-    "【時距】v91（2026-12-10T23:30:07+08:00）→ v92（2026-12-13T23:30:07+08:00）＝3 日（週末間隔），date 校準 Sun Dec 13 23:30:07 CST 2026 → 2026-12-13T23:30:07+08:00 / 2026-12-13T15:30:07Z → v26.1213.2330，零偏移。",
-    "【tech】tech-scouting #162 v59.1211.1200（12/11 12:00 CST）stream.json 已修改未 commit；mattpocock/skills +1,203 累計 34.7 萬星王座，unslothai/unsloth +1,012、ggml-org/llama.cpp +571 本地 LLM 發燒，Infisical/infisical +678 AI Agent 安全。",
+    "【時距】v92（2026-12-13T23:30:07+08:00）→ v93（2026-12-14T23:30:08+08:00）＝1 日（恢復每日節奏），date 校準 Mon Dec 14 23:30:08 CST 2026 → 2026-12-14T23:30:08+08:00 / 2026-12-14T15:30:08Z → v26.1214.2330，零偏移。",
+    "【tech】tech-scouting #163 v60.1214.1200（12/14 12:00 CST）stream.json 已修改未 commit，archives/2026-12-14_1200_report.md untracked；mksglu/context-mode +1,059（累計 3.9 萬）、DietrichGebert/ponytail +1,316 日增王（累計 21.2 萬）、cloudflare/security-audit-skill +820、NousResearch/hermes-agent +576 擠入 Trending 第 8。",
     "【pine】#155 v26.1201.0635（12/1 06:35）199 策略已 commit，worktree 乾淨，今日零新增。",
-    "【astrology】占卜累積至 12/9 共 19 個 divination 已 commit；12/12 新卦文 divination_20261212_v2612120600.md 為 untracked，待 commit 清零。",
+    "【astrology】占卜累積至 12/9 共 19 個 divination 已 commit；12/12 新卦文 divination_20261212_v2612120600.md（山火賁→火天大有）為 untracked，待 commit 清零。",
     "【curiosity/crypto/physical/social/policy/kronos】皆靜默，curiosity 自 09/12、crypto/physical/social/policy 自 03/31、kronos 自 05/08。",
-    "【資源】df 382G/468G（86%，63G 可用），與 v91 比較微升（381G→382G +1G，65G→63G -2G，86% 持平）。"
+    "【資源】df 383G/468G（87%，62G 可用），與 v92 比較微升（382G→383G +1G，63G→62G -1G，86%→87% +1%）。"
   ],
   "next_actions": [
-    "【最高—清零版控債】telenexus v92 commit/push 後，同步 commit/push tech-scouting #162 與 my-astrology 12/12 卦文，所有支柱 worktree 持續乾淨。",
-    "【高—恢復每日節奏】確認 runner 每日 23:xx CST 觸發穩定，v91→v92 週末 3 日間隔後恢復每日蒸餾，date 零偏移。",
-    "【高—容量治理】system-cleanup 後複核 df；若 >=86% 盤點 workspace 大目錄與 archives 分層，設容量閾值告警。"
+    "【最高—清零版控債】telenexus v93 commit/push 後，同步 commit/push tech-scouting #163 與 my-astrology 12/12 卦文，所有支柱 worktree 持續乾淨。",
+    "【高—恢復每日節奏】確認 runner 每日 23:xx CST 觸發穩定，v92→v93 1 日間隔，date 零偏移（23:30:08）。",
+    "【高—容量治理】system-cleanup 後複核 df；若 >=87% 盤點 workspace 大目錄與 archives 分層，設容量閾值告警。"
   ],
   "system_resources": {
-    "disk_usage": "382G / 468G（86%，63G 可用）",
-    "disk_change": "與 v91 比較微升：381G→382G（+1G）、65G→63G（-2G）、86% 持平。仍處高位。",
+    "disk_usage": "383G / 468G（87%，62G 可用）",
+    "disk_change": "與 v92 比較微升：382G→383G（+1G）、63G→62G（-1G）、86%→87%（+1%）。仍處高位。",
     "memory_cli": "6,289 messages, Last Active 2026/12/2 下午12:00:44",
-    "notes": "12/13（週日 W49）2330 CST。基調：『tech-scouting #162 與 my-astrology 12/12 卦文重現版控債，date 嚴格零偏移對齊，磁碟微升 382G/86%，週末間隔後恢復每日節奏。』"
+    "notes": "12/14（週一 W50）2330 CST。基調：『tech-scouting #163 v60 與 my-astrology 12/12 卦文版控債持續，date 嚴格零偏移對齊 23:30:08，磁碟微升 383G/87%，恢復每日節奏。』"
   },
-  "audit_memo": "12/13 23:30 CST 排程 #92 觸發 v92。date 校準：Sun Dec 13 23:30:07 CST 2026 → 2026-12-13T23:30:07+08:00 / 2026-12-13T15:30:07Z → v26.1213.2330，零偏移。取證：① git 狀態：telenexus-insight-hub worktree 乾淨（v91 已 commit），tech-scouting dirty（#162 stream.json 未 commit），my-astrology dirty untracked（12/12 卦文），其餘支柱靜默。② 產物：telenexus-insight-hub stream.json v92（12/13 23:30，嚴格對齊 date）。③ 資源：df 382G/468G 86% 63G。④ 後續依排程執行 git add/commit/push、Memoria 整理、system-cleanup。"
+  "audit_memo": "12/14 23:30 CST 排程 #93 觸發 v93。date 校準：Mon Dec 14 23:30:08 CST 2026 → 2026-12-14T23:30:08+08:00 / 2026-12-14T15:30:08Z → v26.1214.2330，零偏移。取證：① git 狀態：telenexus-insight-hub worktree 乾淨（v92 已 commit），tech-scouting dirty（#163 stream.json v60 未 commit + archives 報告 untracked），my-astrology dirty untracked（12/12 卦文），其餘支柱靜默。② 產物：telenexus-insight-hub stream.json v93（12/14 23:30:08，嚴格對齊 date）。③ 資源：df 383G/468G 87% 62G。④ 後續依排程執行 git add/commit/push、Memoria 整理、system-cleanup。"
 }
