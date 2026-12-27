@@ -1,41 +1,41 @@
 {
-  "version": "v26.1226.2330",
+  "version": "v26.1227.2330",
   "source": "TeleNexus-Insight-Hub",
-  "timestamp": "2026-12-26T23:30:09+08:00",
-  "ts_utc": "2026-12-26T15:30:09Z",
-  "date_calibrated": "Sat Dec 26 23:30:09 CST 2026",
-  "cycle": "W52 Sat — 排程 #105 觸發全域洞察蒸餾與記憶規訓 v105（間隔 1 日：12/25 v104→12/26 v105，每日節奏持續）。本日呈現『tech-scouting #169 v66 已產出（2026-12-25 12:00 CST），my-astrology 20 divination 全版控，date 嚴格零偏移對齊 23:30:09，磁碟 385G/87% 持高位』",
+  "timestamp": "2026-12-27T23:30:07+08:00",
+  "ts_utc": "2026-12-27T15:30:07Z",
+  "date_calibrated": "Sun Dec 27 23:30:07 CST 2026",
+  "cycle": "W52 Sun — 排程 #106 觸發全域洞察蒸餾與記憶規訓 v106（間隔 1 日：12/26 v105→12/27 v106，每日節奏持續）。本日呈現『tech-scouting #171 v68 已產出（2026-12-27 12:00 CST），AI Agent 基礎設施與開發者工具主軸，15 檔每日熱門日增 +9,356⭐，date 嚴格零偏移對齊 23:30:07，磁碟 387G/87% 持高位』",
   "signal_level": "medium",
   "global_evolution_status": {
-    "sovereignty_level": "TECH_SCOUTING_169_V66_12_25_VERSION_DEBT_CLEARED_ASTROLOGY_20_DIVINATION_ALL_VERSION_CONTROLLED_ALL_WORKTREES_CLEAN_DATE_ZERO_OFFSET_DISK_87PCT_V105",
+    "sovereignty_level": "TECH_SCOUTING_171_V68_12_27_VERSION_DEBT_CLEAR_AI_AGENT_INFRASTRUCTURE_LEADING_15_PROJECTS_9356_STARS_DATE_ZERO_OFFSET_DISK_87PCT_V106",
     "core_breakthroughs": [
-      "【高信號—tech-scouting #167 v63.1219.2330 已 commit 並 push】origin/main 已與本地同步，版控債 v61+v62+v63 已清；mattpocock/skills 353,165 vs obra/superpowers 340,949，差距 12,216；NousResearch/hermes-agent 274,632；核心艦隊 10 檔 2 日 +8,865⭐；AI Coding Agent 與 Agent 安全雙主軸持續發燒。",
-      "【中信號—版控債已清】tech-scouting-hub-git origin/main..HEAD 已同步，無 unpushed commits；my-astrology 累計 20 divination 全版控，worktree 乾淨。",
-      "【中信號—資源持高位 87%】df 385G/468G（87%，60G 可用），與 v101 持平，system-cleanup 執行後需複核。"
+      "【高信號—tech-scouting #171 v68.1227.1200 已產出】anthropics/claude-code-action（#6，+253⭐）與 kalil0321/reverse-api-engineer（#5，+1,380⭐）領銜 AI 編碼動作落地；Thysrael/Horizon（#1，+1,276⭐）與 nextlevelbuilder/ui-ux-pro-max-skill（#3，+1,299⭐）顯示 AI 新聞雷達與生成式 UI 需求升溫；15 檔每日熱門日增合計約 +9,356⭐。",
+      "【中信號—磁碟持高位 87%】df 387G/468G（87%，58G 可用），與 v105 385G 略增 2G，system-cleanup 執行後需複核。",
+      "【中信號—全支柱 idle】tech-scouting #171 已落盤，my-astrology 20 divination 全版控，其餘支柱（pine/curiosity/crypto/physical/social/policy/kronos）今日零新增，worktree 乾淨。"
     ]
   },
   "high_signal_insights": [
     {
-      "domain": "delivery_debt",
-      "insight": "tech-scouting #166 v62.1218.1200 與 #167 v63.1219.2330 均已 commit 並已 push（origin/main..HEAD 已同步，版控債已清），my-astrology 20 divination 全版控，所有支柱 worktree 乾淨。",
-      "actionable": "維持每日 commit/push 節奏，避免新增 unpushed 或 untracked 變更。"
+      "domain": "tech_trend",
+      "insight": "tech-scouting #171（2026-12-27 12:00 CST）：AI Agent 基礎設施與隨手可用的開發者工具領銜，anthropics/claude-code-action、kalil0321/reverse-api-engineer、Thysrael/Horizon、nextlevelbuilder/ui-ux-pro-max-skill、thesysdev/openui 等 15 檔每日熱門日增合計約 +9,356⭐；AI 編碼動作、AI 新聞簡報、生成式 UI/UX、Agent 評估與文件處理為五大趨勢。",
+      "actionable": "重點追蹤 anthropics/claude-code_action 與 kalil0321/reverse-api-engineer 的 AI 編碼動作路線，評估與 TeleNexus 本地 AI 助理終端整合與 CI/CD 自動化可能性；關注 Thysrael/Horizon 與 future-agi/future-agi 作為資訊簡報與 Agent 評估參考架構。"
     },
     {
-      "domain": "tech_trend",
-      "insight": "AI Coding Agent 與 Agent 安全/審計雙主軸領先，mattpocock/skills 353,165 vs obra/superpowers 340,949（差距 12,216）、NousResearch/hermes-agent 274,632；核心艦隊 10 檔 2 日 +8,865⭐；12/18 新增 artex-arsenal-kit/github-wiki-generator/8085-microprocessor-simulator；12/19 新增 the-shop/mitnc 2,845。",
-      "actionable": "持續追蹤本地 LLM 與 Agent 技能包商品化，納入後續 tech-scouting 每日蒸餾。"
+      "domain": "delivery_debt",
+      "insight": "telenexus-insight-hub-git v105 已 commit 並 push（origin/main..HEAD 已同步），worktree 乾淨，無 unpushed commits。",
+      "actionable": "v106 立即 git add/commit/push，timestamp 嚴格對齊 date 輸出 23:30:07，零偏移。"
     },
     {
       "domain": "capacity_governance",
-      "insight": "磁碟 385G/468G（87%，60G 可用），與 v101 持平，仍處高位。",
+      "insight": "磁碟 387G/468G（87%，58G 可用），與 v105 385G 略增 2G，仍處高位。",
       "actionable": "system-cleanup 後複核 df；若持續 >=87%，盤點 /app/workspace 大目錄、archives/exports 分層、舊備份與未追蹤大型檔，設定容量閾值告警。"
     }
   ],
   "pillar_project_snapshots": {
     "tech-scouting-hub-git": {
-      "last_updated": "2026-12-25T12:00:00+08:00",
-      "status": "ACTIVE — #169 v66.1225.1200 stream.json 已產出（2026-12-25 12:00 CST），mlflow/mlflow 與 vllm-project/vllm 領銜 AI Agent 與 LLM 基礎設施主軸，23 檔每日熱門累計約 134 萬⭐",
-      "today_activity": "#169（2026-12-25 12:00 CST）已落盤：mlflow/mlflow（#1）、vllm-project/vllm（#8）、n8n-io/n8n（#9）顯示企業級 AI 工程化與推理部署需求持續升溫；kalil0321/reverse-api-engineer、NVIDIA/NOCA、earendil-works/pi、alibaba/open-code-review 以 Agent 為核心的開發鏈路快速成形。"
+      "last_updated": "2026-12-27T12:00:00+08:00",
+      "status": "ACTIVE — #171 v68.1227.1200 stream.json 已產出（2026-12-27 12:00 CST），AI Agent 基礎設施與開發者工具主軸，15 檔每日熱門日增合計約 +9,356⭐",
+      "today_activity": "#171（2026-12-27 12:00 CST）已落盤：Thysrael/Horizon（#1，+1,276⭐）、nextlevelbuilder/ui-ux-pro-max-skill（#3，+1,299⭐）、kalil0321/reverse-api-engineer（#5，+1,380⭐）、anthropics/claude-code-action（#6，+253⭐）、thesysdev/openui（#7，+938⭐）、alibaba/open-code-review（#8，+433⭐）、future-agi/future-agi（#10，+906⭐）顯示 AI Agent 與開發者工具需求持續升溫。"
     },
     "pine-trading-strategies-git": {
       "last_updated": "2026-12-01T06:35:00+08:00",
@@ -78,15 +78,15 @@
       "today_activity": "今日無活動。"
     },
     "telenexus-insight-hub-git": {
-      "last_updated": "2026-12-26T23:30:09+08:00",
-      "status": "ACTIVE — v105 出刊，date 嚴格零偏移對齊 Sat Dec 26 23:30:09 CST 2026 → 2026-12-26T23:30:09+08:00 / 2026-12-26T15:30:09Z；worktree 乾淨，v105 待 commit",
-      "today_activity": "校準系統時間（Sat Dec 26 23:30:09 CST 2026）→ 2026-12-26T23:30:09+08:00 / 2026-12-26T15:30:09Z，零偏移；盤點支柱 git 狀態與今日產物（全支柱 idle，無新 commit）、蒸餾高信號、更新 stream.json v105；後續執行 git add/commit/push、Memoria prune、system-cleanup。"
+      "last_updated": "2026-12-27T23:30:07+08:00",
+      "status": "ACTIVE — v106 出刊，date 嚴格零偏移對齊 Sun Dec 27 23:30:07 CST 2026 → 2026-12-27T23:30:07+08:00 / 2026-12-27T15:30:07Z；worktree 乾淨，v106 待 commit",
+      "today_activity": "校準系統時間（Sun Dec 27 23:30:07 CST 2026）→ 2026-12-27T23:30:07+08:00 / 2026-12-27T15:30:07Z，零偏移；盤點支柱 git 狀態與今日產物（tech-scouting #171 已產出，其餘支柱 idle）、蒸餾高信號、更新 stream.json v106；後續執行 git add/commit/push、Memoria prune、system-cleanup。"
     }
   },
   "six_pole_matrix": {
     "Tech": {
       "activity": "active",
-      "note": "tech-scouting #169 v66.1225.1200（2026-12-25 12:00 CST）已產出；mlflow/mlflow 與 vllm-project/vllm 領銜 AI Agent 與 LLM 基礎設施主軸，23 檔每日熱門累計約 134 萬⭐，AI Agent 編碼與自動化鏈路快速成形。"
+      "note": "tech-scouting #171 v68.1227.1200（2026-12-27 12:00 CST）已產出；AI Agent 基礎設施與開發者工具主軸，15 檔每日熱門日增約 +9,356⭐，AI 編碼動作與生成式 UI 快速成形。"
     },
     "Crypto": {
       "activity": "dormant",
@@ -98,7 +98,7 @@
     },
     "Social": {
       "activity": "clean",
-      "note": "my-astrology 12/12 卦文已 commit，累計 20 divination 全版控；social-sentiment-observatory 無今日變化。"
+      "note": "my-astrology 累計 20 divination 全版控；social-sentiment-observatory 無今日變化。"
     },
     "Policy": {
       "activity": "watch",
@@ -110,25 +110,24 @@
     }
   },
   "observations": [
-    "【時距】v103（2026-12-24T23:30:16+08:00）→ v104（2026-12-25T23:30:06+08:00）→ v105（2026-12-26T23:30:09+08:00）＝每日節奏持續，date 校準 Sat Dec 26 23:30:09 CST 2026 → 2026-12-26T23:30:09+08:00 / 2026-12-26T15:30:09Z → v26.1226.2330，零偏移。",
-    "【tech】tech-scouting #169 v66.1225.1200（2026-12-25 12:00 CST）已產出；mlflow/mlflow（#1，29,622⭐）與 vllm-project/vllm（#8，99,449⭐）領銜 AI Agent 與 LLM 基礎設施主軸；kalil0321/reverse-api-engineer（#17）、NVIDIA/NOCA（#18）、earendil-works/pi（#19）、alibaba/open-code-review（#21）與 n8n-io/n8n（#9）以 Agent 為核心的開發與運維鏈路快速成形；23 檔每日熱門累計約 134 萬⭐。",
+    "【時距】v105（2026-12-26T23:30:09+08:00）→ v106（2026-12-27T23:30:07+08:00）＝每日節奏持續，date 校準 Sun Dec 27 23:30:07 CST 2026 → 2026-12-27T23:30:07+08:00 / 2026-12-27T15:30:07Z → v26.1227.2330，零偏移。",
+    "【tech】tech-scouting #171 v68.1227.1200（2026-12-27 12:00 CST）已產出；Thysrael/Horizon（#1，+1,276⭐）、nextlevelbuilder/ui-ux-pro-max-skill（#3，+1,299⭐）、kalil0321/reverse-api-engineer（#5，+1,380⭐）、anthropics/claude-code-action（#6，+253⭐）、thesysdev/openui（#7，+938⭐）領銜 AI Agent 與開發者工具；15 檔每日熱門日增合計約 +9,356⭐。",
     "【pine】#155 v26.1201.0635（12/1 06:35）199 策略已 commit，worktree 乾淨，今日零新增。",
     "【astrology】占卜累積至 20 個 divination 全版控（12/12 卦文 divination_20261212_v2612120600：山火賁→火天大有，已 commit），無 untracked 債。",
     "【curiosity/crypto/physical/social/policy/kronos】皆靜默，curiosity 自 09/12、crypto/physical/social/policy 自 03/31、kronos 自 05/08。今日全支柱 idle，無新 commit。",
-    "【untracked】crypto-monitor scripts/、tao-of-coding docs/tech-scouting-report-2026-12-03~08.md、telenexus-ghost-grid CLAUDE.md、three-kingdoms-map docs/PLANNING.md 為未追蹤變更，需評估是否納入版控。",
-    "【資源】df 385G/468G（87%，60G 可用），與 v104 持平（385G→385G、60G→60G、87%→87%），仍處高位。"
+    "【資源】df 387G/468G（87%，58G 可用），與 v105 385G 略增 2G，仍處高位。"
   ],
   "next_actions": [
-    "【最高—v105 版控】telenexus-insight-hub stream.json v105 立即 git add/commit/push，timestamp 嚴格對齊 date 輸出 23:30:09，零偏移。",
+    "【最高—v106 版控】telenexus-insight-hub stream.json v106 立即 git add/commit/push，timestamp 嚴格對齊 date 輸出 23:30:07，零偏移。",
     "【高—Memoria 整理】執行 memory:health 檢查 memory 健康；清理 /app/workspace/.memory/sessions.db 舊 runtime artefacts（sessions / events）。",
     "【高—system-cleanup】執行 /app/workspace/projects/system-cleanup/scripts/cleanup.sh，執行後複核 df；若 >=87% 盤點 workspace 大目錄與 archives 分層，設容量閾值告警。",
-    "【高—恢復每日節奏】確認 runner 每日 23:xx CST 觸發穩定，v104→v105 1 日間隔，date 零偏移（23:30:09）。"
+    "【高—恢復每日節奏】確認 runner 每日 23:xx CST 觸發穩定，v105→v106 1 日間隔，date 零偏移（23:30:07）。"
   ],
   "system_resources": {
-    "disk_usage": "385G / 468G（87%，60G 可用）",
-    "disk_change": "與 v102 持平：385G→385G、60G→60G、87%→87%，變動 0G。",
-    "memory_cli": "6,380 messages, 4 sessions, 6 events, Last Active 2026/07/07",
-    "notes": "12/26（週六 W52）2330 CST。基調：『tech-scouting #169 v66 已產出，mlflow 與 vllm 領銜 AI Agent 與 LLM 基礎設施主軸，23 檔每日熱門累計約 134 萬⭐，date 嚴格零偏移對齊 23:30:09，磁碟 385G/87% 持高位，每日節奏持續。』"
+    "disk_usage": "387G / 468G（87%，58G 可用）",
+    "disk_change": "與 v105 略增：385G→387G、60G→58G、87%→87%，變動 +2G。",
+    "memory_cli": "1,601 sessions, 3198 events, 0 skills, Last Active 2026/12/09",
+    "notes": "12/27（週日 W52）2330 CST。基調：『tech-scouting #171 v68 已產出，AI Agent 基礎設施與開發者工具主軸，15 檔每日熱門日增約 +9,356⭐，date 嚴格零偏移對齊 23:30:07，磁碟 387G/87% 持高位，每日節奏持續。』"
   },
-  "audit_memo": "12/26 23:30 CST 排程 #105 觸發 v105。date 校準：Sat Dec 26 23:30:09 CST 2026 → 2026-12-26T23:30:09+08:00 / 2026-12-26T15:30:09Z → v26.1226.2330，零偏移。取證：① 產物：tao-of-coding/docs/tech-scouting-report-2026-12-25.md（#169，2026-12-25 12:00 CST，23 檔每日熱門累計約 134 萬⭐）。② stream.json：tech-scouting-hub-git v66.1225.2330 與 telenexus-insight-hub-git v26.1226.2330 均已更新 timestamp 與版號。③ 資源：df 385G/468G 87% 60G。④ 後續依排程執行 git add/commit/push v105 與 tech-scouting #169 v66、Memoria 整理、system-cleanup。"
+  "audit_memo": "12/27 23:30 CST 排程 #106 觸發 v106。date 校準：Sun Dec 27 23:30:07 CST 2026 → 2026-12-27T23:30:07+08:00 / 2026-12-27T15:30:07Z → v26.1227.2330，零偏移。取證：① 產物：tao-of-coding/docs/tech-scouting-report-2026-12-27.md（#171，2026-12-27 12:00 CST，15 檔每日熱門日增約 +9,356⭐）。② stream.json：telenexus-insight-hub-git v26.1227.2330 已更新 timestamp 與版號。③ 資源：df 387G/468G 87% 58G。④ 後續依排程執行 git add/commit/push v106、Memoria 整理、system-cleanup。"
 }
