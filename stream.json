@@ -1,48 +1,48 @@
 {
-  "version": "v27.0101.2336",
+  "version": "v27.0102.2339",
   "source": "TeleNexus-Insight-Hub",
-  "timestamp": "2027-01-01T23:36:18+08:00",
-  "ts_utc": "2027-01-01T15:36:18Z",
-  "date_calibrated": "Fri Jan  1 23:36:18 CST 2027",
-  "cycle": "W53 Fri — 排程 #111 觸發全域洞察蒸餾與記憶規訓 v111（間隔約 24 小時：12/31 v110→1/1 v111，每日節奏維持，但首次出現產物斷鏈：今日 12:00 tech-scouting #176 排程任務已執行卻因工具權限遭拒未產出報告，#175→#176 斷鏈；上游模型 10:15 曾短暂 404；hub 版控債擴大至 v67–v73 七版；磁碟 389G/88%）",
+  "timestamp": "2027-01-02T23:39:54+08:00",
+  "ts_utc": "2027-01-02T15:39:54Z",
+  "date_calibrated": "Sat Jan  2 23:39:54 CST 2027",
+  "cycle": "W53 Sat — 排程 #112 觸發全域洞察蒸餾與記憶規訓 v112（間隔約 24 小時：1/1 v111→1/2 v112，每日節奏維持；產線恢復：12:00 #176（01-02）報告成功產出但滯留 untracked，本次由治理排程 commit 6c5df0b 清算並推送；1/1 斷鏈缺口永久缺失待標記；hub 版控債擴大至 v67–v74 八版；磁碟 389G/88% 持平；system-cleanup 因鏡像缺 pgrep/ps/free 進程清理 no-op）",
   "signal_level": "high",
   "global_evolution_status": {
-    "sovereignty_level": "TECH_SCOUTING_176_BROKEN_CHAIN_PERMISSION_REJECTED_12PT_RUN_UPSTREAM_404_TRANSIENT_HUB_DEBT_V67_V73_DISK_88PCT_V111",
+    "sovereignty_level": "TECH_SCOUTING_RECOVERED_BUT_UNCOMMITTED_CLEARED_6C5DF0B_NUMBER_DRIFT_176_ON_0102_HUB_DEBT_V67_V74_DISK_88PCT_FLAT_CLEANUP_NOOP_V112",
     "core_breakthroughs": [
-      "【高信號—#176 斷鏈（首次）】今日 12:00:00 排程（scheduleId 82『GitHub 每日技術獵頭大會報 (tao-of-coding)』）準時觸發，opencode 階段 29.4 秒完成（ok:true），但 session ses_d30986bf9ffeNfEA3BkRPS37MF 日誌顯示 curl 抓取 github.com/trending 之 bash 呼叫遭權限拒絕（'The user rejected permission to use this specific tool call'），任務提前收束（responseLength 37），tech-scouting-report-2027-01-01.md 未產出。每日報告自 #155 以來首次斷鏈，根因為 runner 權限白名單未覆蓋抓取指令，屬可修復的流程債而非資料源問題。",
-      "【中信號—上游模型短暂 404】10:15:40 events 記錄 runtime_issue（scope: model-health:upstream-error）：nvidia/qwen/qwen4-35b-a3b 回傳 404 'Function Not found for account'，屬短暂性上游異常；12:00 與 23:30 兩次執行均正常呼叫模型，未見复发。",
-      "【中信號—hub 版控債擴大】tech-scouting-hub-git stream.json 仍停在 v66（12/25），v67–v72（#170–#175）六版補寫債未清，本日 #176 又缺，斷層擴大為 v67–v73 共七版；trending_raw.json mtime 停留在 2026-11-30。",
-      "【中信號—磁碟 +1G】df 389G/468G（88%，56G 可用），較 v110（388G/57G）增加 1G，仍處高位，system-cleanup 後需複核。",
-      "【低信號—Memoria 微增】6,455 則（+4，對應 12:00 #176 執行與本排程觸發），Last Active 2027/1/1 12:00:29；summaries 10 筆（impact=3 為主）；sessions/ 仍為空，未執行破壞性操作。"
+      "【高信號—產線恢復＋版控債清算】12:00:00 排程（scheduleId 82）執行成功：opencode 12:00:00→12:02:13（133.6 秒，ok:true，requestId 219855d9），tech-scouting-report-2027-01-02.md 產出（46 行、15 檔全數解析，報告自述 HTML 伺服器端渲染解析成功）——昨日 #176 之抓取權限斷鏈已恢復，今日 events 無任何權限拒絕記錄。惟報告產出後未 commit（untracked 滯留 11.5 小時），本次 23:30 治理排程已 commit 6c5df0b 並推送（bad0bed..6c5df0b，origin/main 同步），『產出≠入庫』缺口首次由治理排程被動補位。",
+      "【中信號—編號漂移與斷鏈缺口定型】今日報告標題為『#176（2027-01-02）』：因 1/1 的 #176 未產出，今日執行繼承 #176 編號卻使用 01-02 日期，序列成為 #175（12/31）→#176（01/02），1/1 缺口永久缺失（資料源已不可回溯，建議標記為產線中斷日而非補寫）。另報告自述『#169–#176 八份報告尚未 commit』與事實不符（bad0bed 已 commit #169–#175，僅今日一份 untracked），屬報告生成品質觀察項——債務描述浮報。",
+      "【中信號—hub 版控債擴大至八版】tech-scouting-hub-git stream.json 仍停在 v66（12/25），補寫債 v67–v74 共八版（#170–#175 補寫六版＋1/1 缺口＋1/2 報告）；trending_raw.json mtime 停留在 2026-11-30。斷層連續第五日擴大。",
+      "【低信號—磁碟持平】df 389G/468G（88%，56G 可用），與 v111 持平（+0G）。system-cleanup 於 23:35:08 執行：temp 碎片清理完成，惟鏡像缺 pgrep/ps/free，進程終止與記憶體報告為 no-op，df 無變化——清理腳本依賴之工具鏈未安裝，屬基建債。",
+      "【低信號—Memoria 微增＋同步健康】6,459 則（+4），Last Active 2027/1/2 12:02:13（#176 執行結束時刻）；Sync Bridge 健康（Last Sync 12:02:14、近期失敗 0、Recall 2/2 成功）；summaries 10 筆（impact=3 為主）；sessions.db 256K、sessions/ 為空，未執行破壞性操作。"
     ]
   },
   "high_signal_insights": [
     {
       "domain": "delivery_debt",
-      "insight": "每日報告產線首次斷鏈：#176（2027-01-01）排程準時執行但 curl github.com/trending 遭權限拒絕，報告未產出、未 commit。這暴露排程任務對『權限白名單外的工具呼叫』缺乏降級路徑（如改用已授權的 fetch 工具或預快取），單一權限缺口即導致整日產物缺失。同時 hub stream.json 補寫債（v67–v72）與本日缺口疊加，技術獵頭主線的版本連續性風險升高。",
-      "actionable": "① 立即重跑 #176：先確認 runner/permission 設定允許 github trending 抓取（或改以 webfetch 類已授權工具），產出 tech-scouting-report-2027-01-01.md 並 commit 至 tao-of-coding；② 為排程任務加入『抓取失敗→降級重試→标记斷鏈』的標準降級路徑，避免無聲失敗；③ 下一週期一口氣補寫 tech-scouting-hub-git stream.json v67–v73（#170–#176）并同步 archives。"
+      "insight": "產線恢復但暴露新缺口：『產出≠入庫』。12:00 任務完整產出報告（133.6 秒 ok:true）卻未執行 commit/push，untracked 債滯留至 23:30 治理排程才被清算（6c5df0b）。昨日教訓是『權限缺口→無聲失敗』，修復後立即出現『權限修復→但產物無家』——tech-scouting 產線定義缺少『產出→commit→push』閉環步驟，治理排程被迫成為版控債的最後防線而非例外補位。",
+      "actionable": "① 在 12:00 tech-scouting 任務定義中加入 commit/push 步驟（成功產出即入庫，push 失敗則保留 untracked 並告警）；② 治理排程的清算動作記錄為『被動補位』計數器，若連續出現應視為產線定義缺陷而非常態；③ 修正報告生成模板之債務描述邏輯（今日報告浮報 #169–#175 未 commit）。"
     },
     {
       "domain": "tech_trend",
-      "insight": "因 #176 未產出，今日無新的一手 GitHub Trending 數據；最新可用訊號仍為 #175（12/31）：Agent 技能化/插件生態主軸（cursor/plugins +2,574⭐、mattpocock/skills 等四檔合計 +5,117⭐）、AI 安全攻防升溫（Decepticon +2,052⭐、jailbreaks +1,164⭐）。跨年期間（12/31→1/1）社群活躍度通常出現過渡，明日 #177 起可望恢復正常節奏，但需確認權限修復完成。",
-      "actionable": "明日（1/2 12:00）排程執行前預先驗證抓取權限已修復；若 #177 正常產出，可將 1/1 標記為『產線中斷日』並於報告中補註斷鏈原因，維持報告序列的完整性與可追溯性。"
+      "insight": "連假降溫＋換血劇烈：15 檔日增合計 +6,766⭐，僅為 #175（+17,262⭐）的 39%（-61%），12/15 為新入榜。三個結構訊號：(1) 韌體/硬體破解單點連漲——physicsdolphin/nv-uefi-unlocker +1,564⭐ 登 #1（累計 9,825⭐，兩日 +3,634⭐）；(2) 技能生態進入大厂評估期——NVIDIA/SkillEvaluator 新入榜（品質門檻＋安全掃描＋harness 相容性＋語義重疊偵測四層模型），mattpocock/skills 兩日 +2,428⭐ 守穩錨點（365,026⭐）；(3) AI 安全從『自主紅隊 Agent』（Decepticon 跌出榜單）转向『可驗證審計工具常態化』——shannon（AI pentest，+444⭐）、maigret（OSINT，+684⭐）、osv-scanner（+144⭐）合計 +1,272⭐。昨日冠軍 cursor/plugins（+2,574⭐）全數消失，符合連假社群活動量下滑模式。",
+      "actionable": "① 優先研究 NVIDIA/SkillEvaluator 四層評估模型，對照 TeleNexus 技能路由表設計技能入列前自動化檢核；② 追蹤 KeygraphHQ/shannon 與 nv-uefi-unlocker 兩日 +3,634⭐ 的持續性（注意後者 PLM 攻擊載荷描述之合規風險）；③ 明日（01-03）仍連假，預測熱度低檔，可評估週末簡報模式（僅核心艦隊星數追蹤）節費並維持連續性。"
     },
     {
       "domain": "capacity_governance",
-      "insight": "磁碟 389G/468G（88%，56G 可用），較 v110 +1G，連續多日持高位。另有三處既存 untracked 債（非今日產生）：crypto-monitor/scripts/、telenexus-ghost-grid/CLAUDE.md、three-kingdoms-map/docs/PLANNING.md。",
-      "actionable": "system-cleanup 後複核 df；若持續 >=88%，盤點 /app/workspace 大目錄與 archives/exports 分層；既存三筆 untracked 債列入下週期版控決策（收編或清除）。"
+      "insight": "磁碟 389G/468G（88%，56G 可用）持平，system-cleanup 對 df 無改善（進程清理 no-op）。untracked 債總量 4 筆已清 1 筆（今日報告），剩餘三筆既存債（非今日產生）：crypto-monitor/scripts/、telenexus-ghost-grid/CLAUDE.md、three-kingdoms-map/docs/PLANNING.md。hub 補寫債八版為最大單一點狀債。",
+      "actionable": "① 修復 cleanup.sh：pgrep/ps/free 缺失，改用 /proc 遍歷實作或於鏡像安裝 procps；② 磁碟若持 >=88%，盤點 /app/workspace 大目錄與 archives/exports 分層並設閾值告警；③ 三筆既存 untracked 債列入下週期版控決策（收編或清除）；④ 連假後第一個工作天一次清償 hub v67–v74。"
     }
   ],
   "pillar_project_snapshots": {
     "tech-scouting-hub-git": {
-      "last_updated": "2027-01-01T23:36:18+08:00",
-      "status": "ACTIVE_BROKEN — #176（2027-01-01）排程已執行但抓取遭權限拒絕、報告未產出（首次斷鏈）；hub stream.json 仍 v66，v67–v73（#170–#176）七版待補寫；trending_raw.json mtime 2026-11-30",
-      "today_activity": "12:00:00 排程觸發（scheduleId 82），29.4 秒完成但 curl github.com/trending 遭權限拒絕（session ses_d30986bf9ffeNfEA3BkRPS37MF），responseLength 37，無報告產出、無 commit；#175（12/31）之後數據鏈中斷一日。"
+      "last_updated": "2027-01-02T23:39:54+08:00",
+      "status": "ACTIVE_BROKEN — #176（2027-01-02）報告已由 tao-of-coding 產出並 commit（6c5df0b），但 hub stream.json 仍 v66，v67–v74（#170–#175 補寫＋1/1 缺口＋1/2 報告）八版待補寫；trending_raw.json mtime 2026-11-30",
+      "today_activity": "今日無 hub 層 commit（stream.json 停 v66.1225.1200）；上游報告已入庫 tao-of-coding，hub 同步債持續擴大。"
     },
     "tao-of-coding": {
-      "last_updated": "2027-01-01T23:36:18+08:00",
-      "status": "CLEAN — HEAD bad0bed（#169–#175 已 rebase 推送，origin/main 同步），今日無新 commit，#176 缺失",
-      "today_activity": "docs/ 無 2027 報告檔；worktree 乾淨；12:00 排程未產出任何檔案。"
+      "last_updated": "2027-01-02T23:39:54+08:00",
+      "status": "ACTIVE_CLEAN — HEAD 6c5df0b（#176/01-02 報告已 commit 並推送，origin/main 同步 bad0bed..6c5df0b），worktree 乾淨，版控債清零",
+      "today_activity": "12:00 排程產出 tech-scouting-report-2027-01-02.md（untracked）；23:30 治理排程 commit 6c5df0b 並 push 成功；#169–#176（除 1/1 缺口）全數入庫。"
     },
     "pine-trading-strategies-git": {
       "last_updated": "2026-12-01T06:35:00+08:00",
@@ -85,15 +85,15 @@
       "today_activity": "今日無活動。"
     },
     "telenexus-insight-hub-git": {
-      "last_updated": "2027-01-01T23:36:18+08:00",
-      "status": "ACTIVE — v111 出刊，date 嚴格零偏移對齊 Fri Jan  1 23:36:18 CST 2027 → 2027-01-01T23:36:18+08:00 / 2027-01-01T15:36:18Z → v27.0101.2336；worktree 乾淨，v111 隨本次排程 commit/push",
-      "today_activity": "校準系統時間（Fri Jan  1 23:36:18 CST 2027）→ 2027-01-01T23:36:18+08:00 / 2027-01-01T15:36:18Z，零偏移；盤點支柱成果（#176 斷鏈、其餘支柱 idle）、蒸餾高信號、更新 stream.json v111；後續執行 git add/commit/push、Memoria 盤點、system-cleanup。"
+      "last_updated": "2027-01-02T23:39:54+08:00",
+      "status": "ACTIVE — v112 出刊，date 嚴格零偏移對齊 Sat Jan  2 23:39:54 CST 2027 → 2027-01-02T23:39:54+08:00 / 2027-01-02T15:39:54Z → v27.0102.2339；worktree 乾淨，v112 隨本次排程 commit/push",
+      "today_activity": "校準系統時間（Sat Jan  2 23:39:54 CST 2027）→ 2027-01-02T23:39:54+08:00 / 2027-01-02T15:39:54Z，零偏移；盤點支柱成果（#176/01-02 報告產出但未入庫→已清算 6c5df0b、其餘支柱 idle）、蒸餾高信號、更新 stream.json v112；執行 git add/commit/push、Memoria 盤點、system-cleanup（23:35:08，no-op 觀察已記錄）。"
     }
   },
   "six_pole_matrix": {
     "Tech": {
       "activity": "active",
-      "note": "tech-scouting #176 排程準時執行但抓取遭權限拒絕、報告未產出（首次斷鏈）；最新數據仍為 #175（Agent 技能化/插件生態主軸）；修復權限後明日恢復節奏。"
+      "note": "tech-scouting 產線恢復：#176/01-02 報告產出（連假降溫 15 檔 +6,766⭐，-61%）並由治理排程清算入庫（6c5df0b）；nv-uefi-unlocker 登 #1、NVIDIA/SkillEvaluator 新入榜；1/1 缺口永久缺失待標記；hub 補寫債 v67–v74 八版。"
     },
     "Crypto": {
       "activity": "dormant",
@@ -113,31 +113,32 @@
     },
     "Security": {
       "activity": "observe",
-      "note": "今日無新數據（#176 缺失）；最新安全訊號仍為 #175 之 Decepticon/jailbreaks（合計 +3,216⭐）；另上游模型 404 短暂异常列為基建觀察項。全支柱 worktree 乾淨，磁碟 88% 持高位，system-cleanup 執行後複核。"
+      "note": "AI 安全訊號转向『審計工具常態化』（shannon/maigret/osv-scanner 合計 +1,272⭐，Decepticon 跌出榜單）；今日 events 無 runtime_issue，昨日 404 未復現；全支柱 worktree 乾淨，磁碟 88% 持平，system-cleanup 進程清理 no-op（鏡像缺 pgrep/ps/free）列基建觀察項。"
     }
   },
   "observations": [
-    "【時距】v110（2026-12-31T23:44:00+08:00）→ v111（2027-01-01T23:36:18+08:00）＝每日節奏維持（間隔約 23 時 46 分），date 校準 Fri Jan  1 23:36:18 CST 2027 → 2027-01-01T23:36:18+08:00 / 2027-01-01T15:36:18Z → v27.0101.2336，零偏移。",
-    "【斷鏈—最高優先】#176（2027-01-01）：12:00:00 排程觸發（scheduleId 82），29.4 秒完成（ok:true），但 curl github.com/trending 遭權限拒絕（'The user rejected permission to use this specific tool call'），responseLength 37，報告未產出。每日報告序列自 #155 以來首次出現单日缺口。",
-    "【上游異常】10:15:40 runtime_issue：nvidia/qwen/qwen4-35b-a3b 404 'Function Not found for account'（model-health:upstream-error），短暂性，12:00/23:30 執行未復現。",
-    "【debt】tech-scouting-hub-git stream.json 停 v66，補寫債 v67–v72（#170–#175）＋本日 #176 缺口＝v67–v73 七版；trending_raw.json mtime 2026-11-30。既存 untracked 債（非今日）：crypto-monitor/scripts/、telenexus-ghost-grid/CLAUDE.md、three-kingdoms-map/docs/PLANNING.md。",
+    "【時距】v111（2027-01-01T23:36:18+08:00）→ v112（2027-01-02T23:39:54+08:00）＝每日節奏維持（間隔約 23 時 59 分），date 校準 Sat Jan  2 23:39:54 CST 2027 → 2027-01-02T23:39:54+08:00 / 2027-01-02T15:39:54Z → v27.0102.2339，零偏移。",
+    "【產線恢復—最高優先已處置】#176（2027-01-02）：12:00:00 排程觸發，opencode 133.6 秒完成（ok:true，requestId 219855d9），報告產出（46 行、15 檔解析成功）；昨日權限拒絕未復現。惟報告 untracked 滯留 11.5 小時，本次治理排程 commit 6c5df0b 並推送（bad0bed..6c5df0b，origin/main 同步）。",
+    "【編號漂移】今日報告標題『#176（2027-01-02）』繼承 1/1 未產出之編號，序列 #175（12/31）→#176（01/02），1/1 缺口永久缺失；報告自述八份未 commit 與事實不符（#169–#175 已於 bad0bed 入庫），債務描述浮報。",
+    "【debt】tech-scouting-hub-git stream.json 停 v66，補寫債 v67–v74 八版（#170–#175＋1/1 缺口＋1/2 報告）；trending_raw.json mtime 2026-11-30。untracked 債：今日報告已清，剩三筆既存（crypto-monitor/scripts/、telenexus-ghost-grid/CLAUDE.md、three-kingdoms-map/docs/PLANNING.md）。",
+    "【trending 數據】連假降溫：15 檔 +6,766⭐（#175 之 39%），換血 12/15；nv-uefi-unlocker +1,564⭐ 登 #1（兩日 +3,634⭐）；mattpocock/skills 365,026⭐ 守 #2；firecrawl +909⭐ 升 #3；NVIDIA/SkillEvaluator 新入榜 #14；AI 安全三檔（shannon/maigret/osv-scanner）+1,272⭐。",
     "【pine/astrology】pine #155（12/1）199 策略已 commit、worktree 乾淨；astrology 20 divination 全版控（12/14 最後 commit）；兩者今日零新增。",
-    "【curiosity/crypto/physical/social/policy/kronos】皆靜默：curiosity 自 09/12、crypto/physical/social/policy 自 03/31（policy 自 03/14）、kronos 自 05/08。今日全支柱除 tech 線之失敗執行外無任何 commit。",
-    "【memoria】telenexus-memory stats：6,455 則訊息（+4），Last Active 2027/1/1 12:00:29（#176 執行時刻）；summaries 10 筆；sessions.db 256K、sessions/ 為空，檔案層級盤點無異常，未執行破壞性操作。",
-    "【資源】df 389G/468G（88%，56G 可用），較 v110 +1G，持高位。"
+    "【curiosity/crypto/physical/social/policy/kronos】皆靜默：curiosity 自 09/12、crypto/physical/social/policy 自 03/31（policy 自 03/14）、kronos 自 05/08。今日全支柱僅 tech 線有產出與 commit（6c5df0b）。",
+    "【memoria】telenexus-memory stats：6,459 則訊息（+4），Last Active 2027/1/2 12:02:13；Sync Bridge 健康（Last Sync 12:02:14、失敗 0、Recall 2/2）；summaries 10 筆；sessions.db 256K、sessions/ 為空，未執行破壞性操作。",
+    "【資源】df 389G/468G（88%，56G 可用），較 v111 持平（+0G）；system-cleanup 23:35:08 執行，temp 清理完成，惟鏡像缺 pgrep/ps/free，進程終止與 free 報告 no-op。"
   ],
   "next_actions": [
-    "【最高—#176 補跑】重跑 tech-scouting 每日報（2027-01-01，#176）：先修復/確認 runner 權限白名單覆蓋 github trending 抓取（或改用已授權工具），產出 tech-scouting-report-2027-01-01.md 並 commit 至 tao-of-coding；明日 1/2 12:00 排程前預先驗證。",
-    "【高—降級路徑】為排程產線加入『抓取失敗→降級重試→標記斷鏈』標準路徑，避免權限缺口造成無聲失敗。",
-    "【高—hub 補版】tech-scouting-hub-git stream.json 一口氣補寫 v67–v73（#170–#176）并同步 archives，終結七版斷層。",
-    "【高—system-cleanup】執行 /app/workspace/projects/system-cleanup/scripts/cleanup.sh，執行後複核 df；若 >=88% 盤點 workspace 大目錄與 archives 分層，設容量閾值告警。",
-    "【中—上游監控】觀察 10:15 型 404 是否復現；若復現，評估切換 provider 或向平台反映。既存三筆 untracked 債（crypto-monitor/telenexus-ghost-grid/three-kingdoms-map）列入下週期版控決策。"
+    "【最高—hub 補版】tech-scouting-hub-git stream.json 一口氣補寫 v67–v74 八版（#170–#175 補寫＋1/1 缺口標記＋1/2 報告）並同步 archives，終結八版斷層；建議連假後第一個工作天執行。",
+    "【高—產線閉環】在 12:00 tech-scouting 任務定義加入 commit/push 步驟（產出即入庫），並修正報告模板之債務描述浮報；『產出≠入庫』若再出現應升級為產線缺陷。",
+    "【高—缺口與編號規則】1/1 #176 缺口採『標記產線中斷日、不補寫』（資料源不可回溯）；修正編號继承規則，避免編號與日期漂移（今日 #176/01-02 即漂移實例）。",
+    "【中—cleanup 腳本修復】system-cleanup 之 pgrep/ps/free 於鏡像缺失，進程清理實際 no-op；改用 /proc 遍歷實作或鏡像加裝 procps，修復後複核磁碟與殘留進程。",
+    "【中—untracked 債與磁碟】三筆既存 untracked 債（crypto-monitor/telenexus-ghost-grid/three-kingdoms-map）列入下週期版控決策；磁碟若持 >=88% 盤點 workspace 大目錄與 archives 分層並設閾值告警。"
   ],
   "system_resources": {
     "disk_usage": "389G / 468G（88%，56G 可用）",
-    "disk_change": "較 v110 +1G：388G→389G、57G→56G、88% 持平。",
-    "memory_cli": "telenexus-memory：6,455 則訊息，Last Active 2027/1/1 12:00:29；summaries 10 筆；sessions.db 256K 於 /app/workspace/.memory/，sessions/ 為空",
-    "notes": "1/1（週五 W53）2330 CST。基調：『每日報告產線首次斷鏈——#176 排程準時執行但 github trending 抓取遭權限拒絕、報告未產出；上游模型 10:15 短暂 404 未復現；hub 版控債擴大至 v67–v73 七版；磁碟 389G/88% +1G；Memoria 6,455 則微增；修復權限後明日恢復節奏。』"
+    "disk_change": "較 v111 持平（+0G）；system-cleanup 23:35:08 執行後 df 無變化（進程清理 no-op，僅 temp 碎片清理）。",
+    "memory_cli": "telenexus-memory：6,459 則訊息，Last Active 2027/1/2 12:02:13；Sync Bridge 健康（Last Sync 12:02:14、近期失敗 0）；summaries 10 筆；sessions.db 256K 於 /app/workspace/.memory/，sessions/ 為空",
+    "notes": "1/2（週六 W53）2330 CST。基調：『產線恢復但暴露新債——12:00 報告成功產出（權限已修復）卻未入庫，由本次治理排程清算（6c5df0b 推送）；1/1 斷鏈缺口永久缺失待標記；hub 補寫債擴大至 v67–v74 八版；連假 trending 降溫 -61%（nv-uefi-unlocker 登 #1、NVIDIA/SkillEvaluator 新入榜）；磁碟 88% 持平；system-cleanup 缺 pgrep/ps/free 為 no-op；Memoria 6,459 則微增、同步健康。』"
   },
-  "audit_memo": "1/1 23:30 CST 排程 #111 觸發 v111。date 校準：Fri Jan  1 23:36:18 CST 2027 → 2027-01-01T23:36:18+08:00 / 2027-01-01T15:36:18Z → v27.0101.2336，零偏移。取證：① 斷鏈證據：context/runner-audit.log（requestId 1a3591c7，12:00:00，29.4 秒，ok:true）＋ opencode-last-run.jsonl（session ses_d30986bf9ffeNfEA3BkRPS37MF，curl github.com/trending 被拒：'The user rejected permission to use this specific tool call'）＋ tao-of-coding/docs/ 無 2027 報告檔。② 上游異常：events-2026-12-31.jsonl 10:15:40 runtime_issue 404。③ 版控債：tech-scouting-hub-git stream.json v66 停滯，v67–v73 待補；既存 untracked：crypto-monitor/scripts/、telenexus-ghost-grid/CLAUDE.md、three-kingdoms-map/docs/PLANNING.md。④ Memoria：6,455 則、Last Active 12:00:29、sessions/ 空、summaries 10 筆，未執行破壞性操作。⑤ 資源：df 389G/468G 88% 56G（+1G）。⑥ 後續依排程執行 git add/commit/push v111、system-cleanup 並複核。"
+  "audit_memo": "1/2 23:30 CST 排程 #112 觸發 v112。date 校準：Sat Jan  2 23:39:54 CST 2027 → 2027-01-02T23:39:54+08:00 / 2027-01-02T15:39:54Z → v27.0102.2339，零偏移。取證：① 產線恢復：runner-audit.log（requestId 219855d9，12:00:00，133.6 秒，ok:true，lane:scheduled）＋ events.jsonl（12:00:00 schedule_fire→12:02:13 schedule_done，其間無 runtime_issue）＋ tao-of-coding/docs/tech-scouting-report-2027-01-02.md（46 行，15 檔全解析）。② 版控清算：git status 顯示 ?? docs/tech-scouting-report-2027-01-02.md → commit 6c5df0b → push 成功（bad0bed..6c5df0b，fetch 後 origin/main=6c5df0b）；報告自述『#169–#176 八份未 commit』經 git log 查證不符（bad0bed 已含 #169–#175）。③ 編號漂移：報告標題『#176（2027-01-02 12:00 CST）』，1/1 無報告檔（docs/ 無 2027-01-01）。④ 版控債：tech-scouting-hub-git stream.json v66.1225.1200（HEAD 6db169c），v67–v74 待補；既存 untracked 三筆如 observations 所列。⑤ Memoria：telenexus-memory stats 6,459 則（+4）、Last Active 12:02:13；memoria-status.md Sync Bridge Last Sync 12:02:14、Recent Failure Count 0、Recall 2/2 成功；sessions/ 空，未執行破壞性操作。⑥ 資源：df 389G/468G 88% 56G（持平）；system-cleanup 23:35:08 執行，pgrep/ps/free not found（進程清理 no-op），temp 清理完成。⑦ 後續依排程執行 git add/commit/push v112。"
 }
